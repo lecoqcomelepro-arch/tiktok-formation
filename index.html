@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ViralBoost</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Inter, sans-serif;
+}
+
+body{
+background: radial-gradient(circle at top,#111827,#05070c);
+color:white;
+}
+
+/* GLASS */
+.glass{
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(18px);
+-webkit-backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,0.08);
+border-radius:18px;
+box-shadow:0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* CONTAINER */
+.container{
+max-width:1150px;
+margin:auto;
+padding:0 20px;
+}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:700;
+}
+
+.logo-box{
+width:34px;
+height:34px;
+border-radius:10px;
+background:rgba(255,255,255,0.1);
+border:1px solid rgba(255,255,255,0.15);
+}
+
+nav a{
+color:#aaa;
+text-decoration:none;
+margin-left:18px;
+font-size:13px;
+}
+
+nav a:hover{
+color:white;
+}
+
+/* HERO */
+.hero{
+padding:90px 0 50px;
+text-align:center;
+}
+
+.hero h1{
+font-size:58px;
+font-weight:700;
+line-height:1.1;
+}
+
+.hero p{
+margin-top:18px;
+color:#aaa;
+max-width:700px;
+margin:auto;
+font-size:15px;
+line-height:1.6;
+}
+
+.buttons{
+margin-top:30px;
+display:flex;
+justify-content:center;
+gap:12px;
+}
+
+/* BUTTONS (3D PRESS EFFECT) */
+.btn{
+padding:13px 24px;
+border-radius:14px;
+font-weight:600;
+font-size:13px;
+cursor:pointer;
+transition:all 0.15s ease;
+user-select:none;
+display:inline-block;
+}
+
+/* normal */
+.primary{
+background:white;
+color:black;
+box-shadow:0 6px 0 #cfcfcf;
+}
+
+/* secondary */
+.secondary{
+border:1px solid rgba(255,255,255,0.2);
+color:white;
+box-shadow:0 6px 0 rgba(255,255,255,0.08);
+}
+
+/* HOVER */
+.btn:hover{
+transform:translateY(-2px);
+}
+
+/* CLICK PRESS EFFECT */
+.btn:active{
+transform:translateY(4px);
+box-shadow:0 2px 0 rgba(0,0,0,0.4);
+}
+
+/* SECTIONS */
+section{
+padding:45px 0;
+}
+
+.title{
+text-align:center;
+font-size:28px;
+margin-bottom:25px;
+}
+
+/* PRICING */
+.cards{
+display:flex;
+justify-content:center;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.card{
+width:320px;
+padding:22px;
+}
+
+.price{
+font-size:34px;
+font-weight:700;
+margin:10px 0;
+}
+
+.old{
+text-decoration:line-through;
+color:#777;
+font-size:13px;
+}
+
+.card p{
+color:#aaa;
+font-size:13px;
+line-height:1.5;
+}
+
+.buy{
+display:block;
+margin-top:18px;
+text-align:center;
+padding:12px;
+border-radius:12px;
+background:rgba(255,255,255,0.1);
+border:1px solid rgba(255,255,255,0.12);
+color:white;
+text-decoration:none;
+transition:0.2s;
+}
+
+.buy:hover{
+background:rgba(255,255,255,0.18);
+}
+
+.buy:active{
+transform:scale(0.97);
+}
+
+/* STORY SECTION */
+.story{
+max-width:800px;
+margin:auto;
+padding:25px;
+line-height:1.7;
+color:#b5b5b5;
+font-size:14px;
+}
+
+/* REVIEWS */
+.review{
+max-width:750px;
+margin:10px auto;
+padding:18px;
+color:#aaa;
+font-size:13px;
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+padding:18px;
+color:#aaa;
+font-size:13px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+color:#666;
+font-size:12px;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- NAV -->
+<nav>
+
+<div class="logo">
+<div class="logo-box"></div>
+ViralBoost
+</div>
+
+<div>
+<a href="#pricing">Pricing</a>
+<a href="#story">Story</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+<div class="hero glass">
+
+<h1>Build a TikTok account using AI</h1>
+
+<p>
+Learn how to create viral content with AI tools, grow your audience, and build a real online presence with modern growth strategies.
+</p>
+
+<div class="buttons">
+
+<a class="btn primary" href="#pricing">Get started</a>
+<a class="btn secondary" href="#pricing">View pricing</a>
+
+</div>
+
+</div>
+
+<!-- PRICING -->
+<section id="pricing">
+
+<div class="title">Pricing</div>
+
+<div class="cards">
+
+<div class="card glass">
+
+<h3>Standard</h3>
+<div class="old">19.99 €</div>
+<div class="price">9,99 €</div>
+
+<p>
+Learn how to build a TikTok account using AI and create viral content step by step.
+</p>
+
+<a class="buy" href="YOUR_GUMROAD_STANDARD">Buy</a>
+
+</div>
+
+<div class="card glass">
+
+<h3>Premium</h3>
+<div class="old">29,99 €</div>
+<div class="price">14,99 €</div>
+
+<p>
+Advanced AI strategies, viral systems, and exclusive growth methods.
+</p>
+
+<a class="buy" href="YOUR_GUMROAD_PREMIUM">Upgrade</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STORY -->
+<section id="story">
+
+<div class="title">Story</div>
+
+<div class="story glass">
+
+I started building ViralBoost after spending a lot of time studying how TikTok works and how AI tools can help creators grow faster.<br><br>
+
+I noticed that many people struggle to get views not because they lack talent, but because they don’t understand content strategy, hooks, and consistency.<br><br>
+
+This project was created to simplify everything into a clear system anyone can follow.<br><br>
+
+Today, ViralBoost is focused on helping people learn how to build TikTok accounts using AI tools, create engaging content, and understand what actually works on the platform.
+
+</div>
+
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+
+<div class="title">Reviews</div>
+
+<div class="review glass">No reviews yet. Be among the first students.</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+<div class="title">Contact</div>
+
+<div class="contact glass">
+lecoqcome2010@gmail.com
+</div>
+
+</section>
+
+<footer>
+© 2026 ViralBoost. All rights reserved.
+</footer>
+
+</div>
+
+</body>
+</html>
